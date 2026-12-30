@@ -1,0 +1,11 @@
+# Inputs personales de Advent of Code (no publicar)
+**/input.txt
+**/input*.txt
+
+# Ejecutables y archivos generados
+*.o
+*.out
+*.exe
+/dia1
+/dia3
+/dia6
